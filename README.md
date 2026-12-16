@@ -1,2 +1,2 @@
 # cursach_dataset
-for mgo 
+Дата сет для курсовой работы
